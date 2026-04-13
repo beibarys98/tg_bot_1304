@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Baishev Platform{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav">
+            <div class="brand">
+                <div class="brand-logo">B</div>
+                <div>
+                    <div class="brand-title">Baishev Platform</div>
+                    <div class="brand-subtitle">Студенты и преподаватели</div>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a href="{{ url_for('register') }}">Регистрация</a>
+                <a href="{{ url_for('about') }}">О платформе</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

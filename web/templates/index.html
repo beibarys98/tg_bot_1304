@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}Baishev Platform{% endblock %}
+{% block content %}
+<section class="hero">
+    <div class="container hero-grid">
+        <div>
+            <span class="badge">Онлайн-регистрация</span>
+            <h1>Образовательная платформа для университета и колледжа Баишева</h1>
+            <p class="lead">
+                Пройдите регистрацию на сайте, получите персональный цифровой код и активируйте аккаунт в Telegram-боте.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="{{ url_for('register') }}">Перейти к регистрации</a>
+                <a class="btn btn-secondary" href="{{ url_for('about') }}">Узнать больше</a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <h3>Как это работает</h3>
+            <ol>
+                <li>Выберите роль: студент или преподаватель.</li>
+                <li>Заполните форму регистрации.</li>
+                <li>Получите уникальный 8-значный код.</li>
+                <li>Скопируйте код и подтвердите его в Telegram-боте.</li>
+            </ol>
+        </div>
+    </div>
+</section>
+{% endblock %}

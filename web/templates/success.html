@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Код подтверждения{% endblock %}
+{% block content %}
+<section class="success-section">
+    <div class="container success-card">
+        <h1>Регистрация успешно создана</h1>
+        <p>Ваш персональный код подтверждения:</p>
+        <div class="code-box" id="codeBox">{{ code }}</div>
+        <button class="btn btn-primary" onclick="navigator.clipboard.writeText(document.getElementById('codeBox').innerText)">Скопировать код</button>
+        <p class="hint">Вставьте этот код в Telegram-боте через кнопку «Подтвердить код».</p>
+    </div>
+</section>
+{% endblock %}
